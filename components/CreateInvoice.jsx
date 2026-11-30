@@ -12,7 +12,7 @@ import {
 } from "@/assets/dummyStyles";
 
 /* ---------- API BASE ---------- */
-const API_BASE = "http://localhost:4000";
+const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app/";
 
 /* ---------- storage helpers (unchanged) ---------- */
 /* ----------------- frontend-only: normalize image URLs ----------------- */
@@ -270,10 +270,8 @@ export default function CreateInvoice() {
       } else if (key === "qty") {
         it.qty = value.replace(/[^\d]/g, "");
       } else if (key === "unitPrice") {
-        // 1) sirf digits aur "."
         let v = value.replace(/[^\d.]/g, "");
 
-        // 2) sirf ek decimal point
         const firstDot = v.indexOf(".");
         if (firstDot !== -1) {
           v =
@@ -281,7 +279,6 @@ export default function CreateInvoice() {
             v.slice(firstDot + 1).replace(/\./g, "");
         }
 
-        // 3) max 2 decimal places
         v = v.replace(/^(\d*\.\d{0,2}).*$/, "$1");
 
         it.unitPrice = v;
