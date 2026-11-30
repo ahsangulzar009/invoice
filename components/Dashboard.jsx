@@ -8,8 +8,8 @@ import KpiCard from '@/components/KpiCard';
 import { EyeIcon, FileText, FileTextIcon } from "lucide-react";
 import StatusBadge from '@/components/StatusBadge';
 
-// const API_BASE = "http://localhost:4000";
-const API_BASE = "https://invoice-backend-snowy.vercel.app";
+// const API_BASE_URL = "http://localhost:4000";
+const API_BASE_URL = "https://invoice-backend-snowy.vercel.app";
 
 /* normalize client object */
 function normalizeClient(raw) {
