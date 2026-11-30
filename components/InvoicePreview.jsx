@@ -6,8 +6,8 @@ import { useAuth } from "@/context/AuthContext";
 import { invoicePreviewStyles } from "@/assets/dummyStyles";
 import { getNavState, setNavState } from "@/lib/navState";
 
-// const API_BASE = "http://localhost:4000";
-const API_BASE = "https://invoice-backend-snowy.vercel.app";
+const API_BASE = "http://localhost:4000";
+// const API_BASE = "https://invoice-backend-snowy.vercel.app";
 const PROFILE_ENDPOINT = `${API_BASE}/api/businessProfile/me`;
 const INVOICE_ENDPOINT = (id) => `${API_BASE}/api/invoices/${id}`;
 
@@ -171,9 +171,7 @@ export default function InvoicePreview() {
   );
   const [invoiceError, setInvoiceError] = useState(null);
 
-  const [profile, setProfile] = useState(
-    () => readJSON("business_profile", defaultProfile) || defaultProfile
-  );
+  const [profile, setProfile] = useState(defaultProfile);
   const [profileLoading, setProfileLoading] = useState(false);
 
   const prevTitleRef = useRef(
@@ -306,8 +304,7 @@ export default function InvoicePreview() {
       }
     }
 
-    const stored = readJSON("business_profile", null);
-    if (!stored) fetchProfile();
+    fetchProfile();
     return () => {
       mounted = false;
     };
