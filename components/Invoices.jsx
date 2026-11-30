@@ -9,7 +9,8 @@ import { invoicesStyles } from "@/assets/dummyStyles";
 import { useAuth } from "@/context/AuthContext";
 import { setNavState } from "@/lib/navState";
 
-const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app";
+// const API_BASE = "http://localhost:4000";
+const API_BASE = "https://invoice-backend-snowy.vercel.app";
 
 /* ---------- helpers ---------- */
 /* ----------------- frontend-only: normalize image URLs ----------------- */

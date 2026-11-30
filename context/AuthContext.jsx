@@ -9,7 +9,8 @@ import {
   useState,
 } from "react";
 
-const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app" ;
+// const API_BASE = "http://localhost:4000";
+const API_BASE = "https://invoice-backend-snowy.vercel.app";
 const TOKEN_KEY = "token";
 
 const AuthContext = createContext(null);
