@@ -12,7 +12,7 @@ import {
 } from "@/assets/dummyStyles";
 
 /* ---------- API BASE ---------- */
-const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app/";
+const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app";
 
 /* ---------- storage helpers (unchanged) ---------- */
 /* ----------------- frontend-only: normalize image URLs ----------------- */

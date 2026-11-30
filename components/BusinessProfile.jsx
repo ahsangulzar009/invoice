@@ -10,7 +10,7 @@ import {
   RotateCcw as ResetIcon,
 } from "lucide-react";
 
-const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app/";
+const API_BASE = "http://localhost:4000" || "https://invoice-backend-snowy.vercel.app";
 
 const DEFAULT_META = {
   businessName: "",
